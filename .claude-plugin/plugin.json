@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "claude-brain-hand",
+  "displayName": "Brain/Hand Agent Loop",
+  "version": "0.1.0",
+  "description": "A fenced Brain/Hand coding loop: a read-only Brain plans one tiny task, a Hand executes+tests+commits it, and PreToolUse guard hooks block destructive, privileged, and out-of-fence commands.",
+  "author": {
+    "name": "Felix Sun",
+    "email": "felix@theplant.jp",
+    "url": "https://github.com/sunfmin"
+  },
+  "homepage": "https://github.com/sunfmin/claude-brain-hand",
+  "repository": "https://github.com/sunfmin/claude-brain-hand",
+  "license": "MIT",
+  "keywords": ["agents", "workflow", "safety", "hooks", "automation", "code-review"],
+  "hooks": "./hooks/hooks.json"
+}

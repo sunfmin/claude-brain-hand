@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "sunfmin-brain-hand",
+  "owner": {
+    "name": "Felix Sun",
+    "email": "felix@theplant.jp"
+  },
+  "plugins": [
+    {
+      "name": "claude-brain-hand",
+      "source": "./",
+      "description": "Fenced Brain/Hand coding loop with read-only planner, sandboxed executor, and destructive-command guard hooks.",
+      "category": "automation",
+      "keywords": ["agents", "workflow", "safety"]
+    }
+  ]
+}
